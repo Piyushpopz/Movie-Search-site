@@ -1,0 +1,54 @@
+.Favourites {
+  padding: 2rem;
+  width: 100%;
+  box-sizing: border-box;
+  font-family: custom;
+  
+  background-color: goldenrod;
+}
+
+.Favourites-empty {
+  margin-bottom: 2rem;
+  text-align: center;
+  font-size: 2.5rem;
+  color: #a73737;
+  text-shadow: 2px 2px 4px rgba(122, 89, 89, 0.418);
+}
+
+.Favourites-empty {
+  text-align: center;
+  padding: 4rem 2rem;
+  background-color: rgba(135, 130, 121, 0.783);
+  border-radius: 12px;
+  margin: 2rem auto;
+  max-width: 600px;
+}
+
+.Favourites-empty h2 {
+  margin-bottom: 1rem;
+  font-size: 2rem;
+  color: #e50914;
+}
+
+.Favourites-empty p {
+  color: #413636;
+  font-size: 1.2rem;
+  line-height: 1.6;
+}
+
+
+/* Animation for new favorites being added */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.movies-grid > * {
+  animation: fadeIn 0.3s ease-out forwards;
+}

@@ -1,0 +1,31 @@
+/* html,body{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+} */
+@font-face {
+  font-family: custom;
+  src: url("../assets/Blockosuto.ttf");
+}
+
+@font-face {
+  font-family: custom2;
+  src: url("../assets/Chillax-Semibold.otf");
+}
+.main-content {
+  flex: 1;
+  padding: 2rem;
+  box-sizing: border-box;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  font-family: custom;
+  background-color: rgb(233, 137, 20);
+
+}
+
+a{
+  text-decoration: none;
+}
